@@ -1,10 +1,10 @@
 window.CSC_CONFIG = {
   firebase: {
-    apiKey: "AIzaSyBVhvhIp_oovNIhO4dlZng0V6CpgqYFfnU",
-    authDomain: "cscbvattendance.firebaseapp.com",
-    projectId: "cscbvattendance",
-    storageBucket: "cscbvattendance.firebasestorage.app",
-    messagingSenderId: "299253904028",
-    appId: "1:299253904028:web:bc602eb498f7f5ab207359"
+      apiKey: "AIzaSyDGpTGvkqfUMonQziDrVjTVti3vB8e-eb0",
+      authDomain: "cscbv-web-59e01.firebaseapp.com",
+      projectId: "cscbv-web-59e01",
+      storageBucket: "cscbv-web-59e01.firebasestorage.app",
+      messagingSenderId: "15678713720",
+      appId: "1:15678713720:web:da8c1f68081ec2c561a28d"
   }
 };
